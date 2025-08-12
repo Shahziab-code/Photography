@@ -65,11 +65,6 @@
   transition: 0.3s;
 }
 
-.swiper-button-next:hover,
-.swiper-button-prev:hover {
-  background-color: rgba(0, 0, 0, 0.6);
-}
-
 /* Main container starts form here */
 .hero-main {
   width: 100%;
