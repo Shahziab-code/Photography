@@ -1,6 +1,6 @@
 .hero-img {
   width: 100%;
-  height: auto;
+  height: 100vh;
   display: block;
 }
 
@@ -21,27 +21,112 @@
   text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
 }
 
-.hero-main{
-  /* position: relative; */
+.hero-swiper {
   width: 100%;
-  height: 100vh;
-  /* overflow: hidden; */
+  height: 100vh; /* Full screen height */
 }
 
-.hero-content{
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    height: 100%;
-    width: 100%;
+.hero-swiper .swiper-slide {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #000;
 }
 
-.text-h2{
+.hero-swiper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero-slide {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.hero-title {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  font-size: 3rem;
+  font-weight: bold;
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
+}
+
+/* Navigation arrow styling */
+.swiper-button-next,
+.swiper-button-prev {
+  color: white;
+  padding: 20px;
+  border-radius: 50%;
+  transition: 0.3s;
+}
+
+.swiper-button-next:hover,
+.swiper-button-prev:hover {
+  background-color: rgba(0, 0, 0, 0.6);
+}
+
+/* Main container starts form here */
+.hero-main {
+  width: 100%;
+  height: 120vh;
+  position: relative;
+}
+
+.hero-content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  width: 100%;
+  position: absolute;
+}
+
+.img-box {
+  width: 42rem;
+  height: 50rem;
+  position: relative;
+  top: -2rem;
+  left: -1rem;
+}
+
+.top-right {
+  height: 20rem;
+  width: 11rem;
+  border-radius: 23rem;
+  position: relative;
+  top: -10rem;
+  left: 28rem;
+}
+
+.bottom-img {
+  height: 18rem;
+  width: 11rem;
+  border-radius: 23rem;
+  position: relative;
+  top: 9rem;
+  left: 17rem;
+}
+
+.left-img {
+  height: 39rem;
+  width: 20rem;
+  border-radius: 23rem;
+  position: relative;
+  top: 9rem;
+  left: -15rem;
+}
+
+.text-h2 {
   font-size: 3rem;
   position: relative;
 }
 
-.text-span{
+.text-span {
   font-size: 2.5rem;
   font-family: "Poppins", sans-serif;
 }
@@ -64,22 +149,107 @@
   font-weight: 700;
   line-height: 1.9em;
   font-style: oblique;
+  list-style: none;
+  list-style-type: disclosure-closed;
 }
 
 .Connect-btn {
   position: relative;
   top: 4rem;
-    background-color: #c5b844;
-    font-family: "Poppins", Sans-serif;
-    font-size: 16px;
-    font-weight: 300;
-    fill: #000;
-    color: #000;
-    border-style: none;
-    border-radius: 10px 0 10px 0;
-    padding: 020px 030px 020px 30px;
+  background-color: #c5b844;
+  font-family: "Poppins", Sans-serif;
+  font-size: 16px;
+  font-weight: 300;
+  fill: #000;
+  color: #000;
+  border-style: none;
+  border-radius: 10px 0 10px 0;
+  padding: 020px 030px 020px 30px;
 }
 
-.top-right{
-  width: 23px;
+.Svg-container {
+  position: relative;
+  top: 24rem;
+  right: 4rem;
 }
+
+.gold-cube {
+  width: 7rem;
+  height: 7rem;
+  border: 2px solid #b9aa58;
+  transform: rotateZ(45deg);
+}
+
+.black-cube {
+  width: 7rem;
+  height: 7rem;
+  border: 2px solid #5d5d4f;
+  transform: rotateZ(45deg);
+  position: relative;
+  top: -7rem;
+  left: 2rem;
+}
+
+.section-display {
+  position: relative;
+  top: 5rem;
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.section-taxt {
+  font-size: 9rem;
+  font-weight: bold;
+  color: #000000;
+  line-height: 9rem;
+  text-align: center;
+}
+
+.outlineText-secondary {
+  font-size: 8rem;
+  font-weight: bold;
+  color: #000000;
+  line-height: 12rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* .scrolling-img-background {
+  position: relative;
+  width: 100%;
+  height: 100vh; 
+  background-image: url('../assets/your-collage.jpg'); 
+  background-size: cover;
+  background-attachment: fixed; 
+  background-position: center;
+  z-index: -1;
+} */
+
+/* .scroll-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 10px;
+  transform: rotate(-40deg); 
+  animation: moveBackground 20s linear infinite; 
+} */
+
+/* .scroll-grid img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 10px;
+} */
+
+/* Infinite scrolling animation */
+/* @keyframes moveBackground {
+  0% {
+    transform: translateY(0) rotate(-10deg);
+  }
+  100% {
+    transform: translateY(-50%) rotate(-10deg);
+  }
+} */
